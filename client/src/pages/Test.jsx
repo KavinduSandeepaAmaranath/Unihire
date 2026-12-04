@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar.jsx";
 import Hero from "../components/Hero.jsx";
 import FeaturedJobs from "../components/FeaturedJobs.jsx";
+import BrowseCategories from "../components/BrowseCategories.jsx";
 
 export default function Test() {
   return (
@@ -8,6 +9,7 @@ export default function Test() {
       <Navbar />
       <Hero />
       <FeaturedJobs />
+      <BrowseCategories />
     </>
   );
 }
