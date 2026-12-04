@@ -3,6 +3,7 @@ import Hero from "../components/Hero.jsx";
 import FeaturedJobs from "../components/FeaturedJobs.jsx";
 import BrowseCategories from "../components/BrowseCategories.jsx";
 import HowItWorks from "../components/HowItWorks.jsx";
+import CtaSection from "../components/CtaSection.jsx";
 
 export default function Test() {
   return (
@@ -12,6 +13,7 @@ export default function Test() {
       <FeaturedJobs />
       <BrowseCategories />
       <HowItWorks />
+      <CtaSection />
     </>
   );
 }
