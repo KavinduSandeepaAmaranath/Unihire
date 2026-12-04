@@ -1,3 +1,4 @@
+//when add to components seaction they can use repeatedly 
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { GraduationCap, Bell, User, Menu, X } from "lucide-react";

@@ -1,4 +1,5 @@
-import { useState } from "react";
+//this is tenplate for single card.
+import { useState } from "react"; //import fromreact package 
 import {
   Briefcase,
   Building2,
@@ -7,7 +8,7 @@ import {
   Clock,
   Heart,
   ArrowRight,
-} from "lucide-react";
+} from "lucide-react"; //icon components
 
 export default function JobCard({
   jobTitle,
