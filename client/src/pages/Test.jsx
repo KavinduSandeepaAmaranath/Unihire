@@ -1,20 +1,15 @@
-import Navbar from "../components/Navbar.jsx";
-import Hero from "../components/Hero.jsx";
-import FeaturedJobs from "../components/FeaturedJobs.jsx";
-import BrowseCategories from "../components/BrowseCategories.jsx";
-import HowItWorks from "../components/HowItWorks.jsx";
-import CtaSection from "../components/CtaSection.jsx";
+import { Routes, Route } from "react-router-dom";
+import MainLayout from "../components/MainLayout.jsx";
+import Home from "../pages/Home.jsx";
+import Test from "../pages/Test.jsx";
 
-export default function Test() {
+export default function AppRoutes() {
   return (
-    <>
-      <Navbar />
-      <Hero />
-      <FeaturedJobs />
-      <BrowseCategories />
-      <HowItWorks />
-      <CtaSection />
-    </>
+    <Routes>
+      <Route element={<MainLayout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/test" element={<Test />} />
+      </Route>
+    </Routes>
   );
 }
-//end of cta section
