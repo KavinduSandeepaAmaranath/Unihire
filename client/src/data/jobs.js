@@ -1,3 +1,8 @@
+import cafeImage from "../assets/jobs/cafeAssistant.jpg";
+import dataEntryImage from "../assets/jobs/dataEntry.jpg";
+import mathTutorImage from "../assets/jobs/mathTutor.jpg";
+import salesImage from "../assets/jobs/salesAssistant.jpg";
+
 export const jobs = [
   {
     id: 1,
@@ -7,7 +12,7 @@ export const jobs = [
     pay: "Rs. 800 / day",
     jobType: "Part-time",
     postedDaysAgo: 2,
-    imageUrl: "",
+    imageUrl: cafeImage,
   },
   {
     id: 2,
@@ -17,7 +22,7 @@ export const jobs = [
     pay: "Rs. 600 / day",
     jobType: "Remote",
     postedDaysAgo: 3,
-    imageUrl: "",
+    imageUrl: dataEntryImage,
   },
   {
     id: 3,
@@ -27,7 +32,7 @@ export const jobs = [
     pay: "Rs. 1,000 / hour",
     jobType: "Tutoring",
     postedDaysAgo: 4,
-    imageUrl: "",
+    imageUrl: mathTutorImage,
   },
   {
     id: 4,
@@ -37,6 +42,6 @@ export const jobs = [
     pay: "Rs. 700 / day",
     jobType: "Retail",
     postedDaysAgo: 5,
-    imageUrl: "",
+    imageUrl: salesImage,
   },
 ];

@@ -23,7 +23,7 @@ export default function JobCard({
   const [isLiked, setIsLiked] = useState(false);
 
   return (
-    <div className="rounded-2xl border border-primary-light bg-white p-4 shadow-sm">
+    <div className="flex h-full flex-col rounded-2xl border border-primary-light bg-white p-4 shadow-sm transition-shadow hover:shadow-lg">
       <div className="flex gap-4">
         {/* Image or placeholder */}
         {imageUrl ? (
@@ -74,7 +74,7 @@ export default function JobCard({
       </div>
 
       {/* Footer */}
-      <div className="mt-3 flex items-center justify-between text-xs text-muted">
+     <div className="mt-auto flex items-center justify-between pt-3 text-xs text-muted">
         <span className="flex items-center gap-1">
           <Clock size={14} /> {postedDaysAgo} days ago
         </span>
