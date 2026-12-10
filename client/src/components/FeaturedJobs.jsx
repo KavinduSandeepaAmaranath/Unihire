@@ -3,6 +3,8 @@
 import SectionHeading from "./SectionHeading.jsx";
 import JobCard from "./JobCard.jsx";
 import { jobs } from "../data/jobs.js";
+import StaggerGroup from "./StaggerGroup.jsx";
+import StaggerItem from "./StaggerItem.jsx";
 
 export default function FeaturedJobs() {
   return (
@@ -14,11 +16,13 @@ export default function FeaturedJobs() {
         linkTo="/jobs"
       />
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <StaggerGroup className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {jobs.map((job) => (
-          <JobCard key={job.id} {...job} />
+          <StaggerItem key={job.id}>
+            <JobCard {...job} />
+          </StaggerItem>
         ))}
-      </div>
+      </StaggerGroup>
     </section>
   );
 }

@@ -1,3 +1,4 @@
+
 export default function StepCard({ stepNumber, title, description, icon }) {
   const Icon = icon;
 

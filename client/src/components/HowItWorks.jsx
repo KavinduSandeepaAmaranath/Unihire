@@ -3,6 +3,7 @@ import SectionHeading from "./SectionHeading.jsx";
 import StepCard from "./StepCard.jsx";
 import { steps } from "../data/steps.js";
 
+
 export default function HowItWorks() {
   return (
     <section className="mx-auto max-w-7xl px-6 py-10">

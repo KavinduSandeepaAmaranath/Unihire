@@ -3,6 +3,10 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { GraduationCap, Bell, User, Menu, X } from "lucide-react";
 import { navLinks } from "../data/navLinks.js";
+import { motion } from "motion/react";
+
+
+
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -15,7 +19,12 @@ export default function Navbar() {
     }`;
 
   return (
-    <header className="sticky top-0 z-50 border-b border-primary-light bg-white/90 backdrop-blur">
+    <motion.header
+        initial={{ y: -80, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.5, ease: "easeOut" }}
+        className="sticky top-0 z-50 border-b border-primary-light bg-white/90 backdrop-blur"
+>
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 text-primary">
@@ -106,6 +115,6 @@ export default function Navbar() {
           </div>
         </div>
       )}
-    </header>
+    </motion.header>
   );
 }

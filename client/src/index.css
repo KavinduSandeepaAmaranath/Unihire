@@ -14,3 +14,8 @@ body {
   background-color: var(--color-surface);
   color: var(--color-ink);
 }
+
+html.hasCustomCursor,
+html.hasCustomCursor * {
+  cursor: none !important;
+}

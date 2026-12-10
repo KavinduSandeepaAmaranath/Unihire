@@ -1,10 +1,15 @@
 import { BrowserRouter } from "react-router-dom";
+import { MotionConfig } from "motion/react";
 import AppRoutes from "./routes/AppRoutes.jsx";
+import CustomCursor from "./components/CustomCursor.jsx";
 
 export default function App() {
   return (
     <BrowserRouter>
-      <AppRoutes />
+      <MotionConfig reducedMotion="user">
+        <CustomCursor />
+        <AppRoutes />
+      </MotionConfig>
     </BrowserRouter>
   );
 }

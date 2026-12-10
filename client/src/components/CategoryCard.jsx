@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 
+
 export default function CategoryCard({ label, slug, icon }) {
   const Icon = icon;
 

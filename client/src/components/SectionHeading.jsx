@@ -1,11 +1,20 @@
-//this section heading used 3 time sin this page(line + title + subtitle)
+//this section heading used 3 times in this page (line + title + subtitle)
 
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import { motion } from "motion/react";
+import { fadeUp } from "../utils/animations.js";
+
 
 export default function SectionHeading({ title, subtitle, linkText, linkTo }) {
   return (
-    <div className="flex items-end justify-between gap-4">
+    <motion.div
+      variants={fadeUp}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.5 }}
+      className="flex items-end justify-between gap-4"
+    >
       <div>
         <div className="flex items-center gap-3">
           <span className="h-0.5 w-10 rounded-full bg-primary" />
@@ -22,6 +31,6 @@ export default function SectionHeading({ title, subtitle, linkText, linkTo }) {
           {linkText} <ArrowRight size={16} />
         </Link>
       )}
-    </div>
+    </motion.div>
   );
 }

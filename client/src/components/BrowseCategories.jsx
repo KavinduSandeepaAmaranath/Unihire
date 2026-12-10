@@ -1,6 +1,8 @@
 import SectionHeading from "./SectionHeading.jsx";
 import CategoryCard from "./CategoryCard.jsx";
 import { categories } from "../data/categories.js";
+import StaggerGroup from "./StaggerGroup.jsx";
+import StaggerItem from "./StaggerItem.jsx";
 
 export default function BrowseCategories() {
   return (
@@ -12,11 +14,13 @@ export default function BrowseCategories() {
         linkTo="/jobs"
       />
 
-      <div className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
+      <StaggerGroup className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
         {categories.map((category) => (
-          <CategoryCard key={category.id} {...category} />
+          <StaggerItem key={category.id}>
+              <CategoryCard {...category} />
+          </StaggerItem>
         ))}
-      </div>
+      </StaggerGroup>
     </section>
   );
 }

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Search, MapPin, ChevronDown, SlidersHorizontal } from "lucide-react";
 import { locations } from "../data/locations.js";
 
+
 export default function SearchBar() {
   const [searchText, setSearchText] = useState("");
   const [selectedLocation, setSelectedLocation] = useState("");
