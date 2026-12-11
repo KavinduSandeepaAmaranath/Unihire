@@ -105,8 +105,107 @@ body {
 .role-switch a { color: var(--muted); text-decoration: none; }
 .role-switch a:hover { color: var(--primary); }
 
-/* Mobile */
+
+/* ===== NEW: Responsive ===== */
+
+/* the phone-only logo is hidden on desktop */
+.mobile-logo { display: none; }
+
+/* ---------- Tablet (up to 992px) ---------- */
+@media (max-width: 992px) {
+  .auth-card { max-width: 760px; min-height: 540px; }
+
+  .auth-left { padding: 48px 32px 280px; }
+  .auth-logo { font-size: 26px; margin-bottom: 28px; }
+  .auth-left h2 { font-size: 22px; }
+  .auth-left p { font-size: 15px; }
+
+  /* shrink the animated scene so cards don't overlap */
+  .auth-scene {
+    transform: scale(0.82);
+    transform-origin: bottom center;
+  }
+
+  .auth-right { padding: 40px 32px; }
+}
+
+/* ---------- Phone (up to 768px) ---------- */
 @media (max-width: 768px) {
+  .auth-page { padding: 16px; align-items: flex-start; }
+
+  .auth-card {
+    flex-direction: column;
+    max-width: 480px;
+    min-height: auto;
+    margin: 0 auto;
+    border-radius: 22px;
+  }
+
+  /* hide the purple animated panel */
   .auth-left { display: none; }
+
   .auth-right { padding: 32px 24px; }
+  .auth-right-inner { max-width: 100%; }
+
+  /* show the compact logo on top of the form */
+  .mobile-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  /* 16px stops iPhones zooming in when an input is tapped */
+  .input-field input { font-size: 16px; padding-top: 14px; padding-bottom: 14px; }
+
+  .auth-tabs a { font-size: 15px; }
+}
+
+/* ---------- Small phone (up to 480px) ---------- */
+@media (max-width: 480px) {
+  /* card fills the whole screen */
+  .auth-page { padding: 0; }
+  .auth-card {
+    max-width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .auth-right { padding: 28px 20px; align-items: flex-start; }
+
+  .mobile-logo { font-size: 22px; margin-bottom: 20px; }
+  .auth-tabs { margin-bottom: 24px; }
+  .auth-form { gap: 14px; }
+
+  /* "Remember me" and "Forgot Password?" wrap if too tight */
+  .form-row { flex-wrap: wrap; gap: 8px; }
+
+  /* social buttons share the row equally */
+  .social-row { gap: 10px; }
+  .social-btn { flex: 1; width: auto; max-width: 110px; }
+
+  .role-switch { margin-top: 22px; }
+  .role-switch a { padding: 7px 16px; }
+
+  .success-box h4 { font-size: 18px; }
+}
+
+/* ---------- Very small phone (up to 360px) ---------- */
+@media (max-width: 360px) {
+  .auth-right { padding: 24px 16px; }
+  .mobile-logo { font-size: 20px; }
+  .auth-tabs a { font-size: 14px; }
+  .btn-primary { padding: 14px; }
+}
+
+/* ---------- Phone turned sideways ---------- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .auth-page { align-items: flex-start; padding: 12px; }
+  .auth-card { min-height: auto; }
+  .auth-right { padding: 20px 24px; align-items: flex-start; }
 }

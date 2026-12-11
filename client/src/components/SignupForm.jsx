@@ -1,9 +1,8 @@
 import { useState } from "react";
-import { Mail, Lock, User, Building2 } from "lucide-react";
+import { Mail, Lock, User } from "lucide-react"; // CHANGED: removed Building2
 import InputField from "./InputField";
 
 export default function SignupForm({ role }) {
-  const isEmployer = role === "employer";
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -28,10 +27,11 @@ export default function SignupForm({ role }) {
 
   return (
     <form className="auth-form" onSubmit={handleSubmit}>
+      {/* CHANGED: Full Name for both student and job provider */}
       <InputField
-        icon={isEmployer ? Building2 : User}
+        icon={User}
         name="name"
-        placeholder={isEmployer ? "Company Name" : "Full Name"}
+        placeholder="Full Name"
         value={form.name}
         onChange={handleChange}
       />

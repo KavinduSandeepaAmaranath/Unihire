@@ -4,6 +4,8 @@ import EmployerLogin from "../pages/EmployerLogin";
 import AdminLogin from "../pages/AdminLogin";
 import StudentSignup from "../pages/StudentSignup";
 import EmployerSignup from "../pages/EmployerSignup";
+import ForgotPassword from "../pages/ForgotPassword"; // CHANGED
+import ResetPassword from "../pages/ResetPassword"; // CHANGED
 
 export default function AppRoutes() {
   return (
@@ -14,6 +16,9 @@ export default function AppRoutes() {
       <Route path="/employer/login" element={<EmployerLogin />} />
       <Route path="/employer/signup" element={<EmployerSignup />} />
       <Route path="/admin/login" element={<AdminLogin />} />
+      {/* CHANGED: new routes */}
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/reset-password/:token" element={<ResetPassword />} />
     </Routes>
   );
 }

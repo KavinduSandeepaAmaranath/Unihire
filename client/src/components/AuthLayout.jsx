@@ -1,5 +1,4 @@
 import { NavLink, Link } from "react-router-dom";
-// CHANGED: new icons for the scene
 import {
   GraduationCap,
   Briefcase,
@@ -12,7 +11,13 @@ import {
   Check,
 } from "lucide-react";
 
-export default function AuthLayout({ basePath, current, children }) {
+export default function AuthLayout({
+  basePath,
+  current,
+  title,
+  hideSwitch,
+  children,
+}) {
   return (
     <div className="auth-page">
       <div className="auth-card">
@@ -27,7 +32,7 @@ export default function AuthLayout({ basePath, current, children }) {
             Your part-time job partner <br /> at university!
           </p>
 
-          {/* CHANGED: animated scene (replaces the building SVG) */}
+          {/* animated scene */}
           <div className="auth-scene" aria-hidden="true">
             {/* sparkles */}
             {[
@@ -103,9 +108,15 @@ export default function AuthLayout({ basePath, current, children }) {
           </div>
         </div>
 
-        {/* RIGHT PANEL (unchanged) */}
+        {/* RIGHT PANEL */}
         <div className="auth-right">
           <div className="auth-right-inner">
+            {/* logo shown only on phones */}
+            <div className="mobile-logo">
+              <GraduationCap size={28} />
+              <span>UniPartTime</span>
+            </div>
+
             {basePath && (
               <div className="auth-tabs">
                 <NavLink to={`${basePath}/login`}>Login</NavLink>
@@ -113,16 +124,19 @@ export default function AuthLayout({ basePath, current, children }) {
               </div>
             )}
 
-            {!basePath && <h3 className="admin-title">Admin Login</h3>}
+            {/* FIXED: shows the title prop, not fixed text */}
+            {title && <h3 className="admin-title">{title}</h3>}
 
             {children}
 
-            <div className="role-switch">
-              <span>Continue as</span>
-              {current !== "student" && <Link to="/student/login">Student</Link>}
-              {current !== "employer" && <Link to="/employer/login">Employer</Link>}
-              {current !== "admin" && <Link to="/admin/login">Admin</Link>}
-            </div>
+            {/* hidden on forgot / reset pages */}
+            {!hideSwitch && (
+              <div className="role-switch">
+                <span>Continue as</span>
+                {current !== "student" && <Link to="/student/login">Student</Link>}
+                {current !== "employer" && <Link to="/employer/login">Job Provider</Link>}
+              </div>
+            )}
           </div>
         </div>
       </div>
