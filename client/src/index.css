@@ -1,13 +1,17 @@
 @import "tailwindcss";
 /*define the purple color palate*/
 @theme {
-  --color-primary: #5b21b6;
-  --color-primary-dark: #4c1d95;
-  --color-primary-light: #ede9fe;
-  --color-surface: #f8f6ff;
-  --color-ink: #1e1b4b;
-  --color-muted: #6b7280;
+  --color-primary: #6336b8;
+  --color-primary-dark: #4f2a94;
+  --color-primary-light: #eee8fc;
+  --color-surface: #f7f5ff;
+  --color-ink: #252044;
+  --color-muted: #55536a;
+  --color-line: #e5ddf7;
+  --color-coral: #ff806e;
+  --color-coral-light: #ffe9e5;
   --font-sans: "Poppins", system-ui, sans-serif;
+  --color-coral-dark: #b9341f;
 }
 
 body {
